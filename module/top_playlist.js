@@ -6,14 +6,14 @@ const { appid, clientver, signParamsKey } = require('../util');
 module.exports = (params, useAxios) => {
   const dateTime = (Date.now() / 1000).toFixed(0);
   const specialRecommend = {
-    withtag: params?.withtag || 1,
-    withsong: params?.withsong || 1,
+    withtag: params?.withtag ?? 1,
+    withsong: params?.withsong ?? 1,
     sort: params?.sort || 1,
     ugc: 1,
     is_selected: 0,
     withrecommend: 1,
     area_code: 1,
-    categoryid: params?.category_id || 0,
+    categoryid: params?.category_id ?? 0,
   };
 
   const dataMap = {
